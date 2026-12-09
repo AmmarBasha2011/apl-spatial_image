@@ -1,20 +1,20 @@
 {
-  "name": "spatial_image",
-  "package": "spatial_image",
-  "version": "1.0.0",
-  "title": "مكتبة spatial_image — مكتبة spatial_image للغة APL للغة APL",
-  "description": "مكتبة spatial_image للغة APL. كلمات عربية للغة APL تلف حزمة spatial_image.",
-  "entry": "spatial_image_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spatial_image"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spatial_image"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spatial_image"
+ "name": "spatial_image",
+ "package": "spatial_image",
+ "version": "1.0.0",
+ "title": "مكتبة spatial_image للغة APL",
+ "description": "مكتبة spatial_image للغة APL. كلمات عربية للغة APL تلف حزمة spatial_image.",
+ "entry": "spatial_image_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spatial_image"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spatial_image"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spatial_image"
 }
